@@ -1,0 +1,177 @@
+.filters {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.filters-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #e0e0e0;
+  margin-bottom: 0.5rem;
+}
+
+.filters-header h3 {
+  font-size: 1.1rem;
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+.reset-btn {
+  padding: 0.4rem 0.875rem;
+  font-size: 0.85rem;
+  background: #f5f5f5;
+  border: 1px solid #e0e0e0;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: background 0.2s;
+  color: #333;
+}
+
+.reset-btn:hover {
+  background: #e8e8e8;
+}
+
+.filter-section {
+  border: 1px solid #e0e0e0;
+  border-radius: 3px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.filter-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+  user-select: none;
+  background: #fafafa;
+  transition: background 0.2s;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.filter-section-header:hover {
+  background: #f5f5f5;
+}
+
+.filter-section-header h4 {
+  font-size: 0.9rem;
+  color: #333;
+  font-weight: 500;
+  margin: 0;
+}
+
+.toggle-icon {
+  font-size: 1.1rem;
+  color: #666;
+  font-weight: normal;
+}
+
+.filter-options {
+  padding: 0.75rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  padding: 0.25rem;
+  border-radius: 2px;
+  transition: background 0.2s;
+}
+
+.checkbox-label:hover {
+  background: #f9f9f9;
+}
+
+.checkbox-label input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: #333;
+}
+
+.checkbox-label span {
+  font-size: 0.875rem;
+  color: #444;
+}
+
+.price-inputs {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.price-input {
+  flex: 1;
+  padding: 0.5rem;
+  font-size: 0.875rem;
+  border: 1px solid #d0d0d0;
+  border-radius: 3px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.price-input:focus {
+  border-color: #333;
+}
+
+.price-range-info {
+  font-size: 0.8rem;
+  color: #999;
+  text-align: center;
+}
+
+.specifications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+}
+
+.spec-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.spec-name {
+  font-weight: 500;
+  font-size: 0.85rem;
+  color: #333;
+  padding: 0.25rem 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.filter-options::-webkit-scrollbar {
+  width: 5px;
+}
+
+.filter-options::-webkit-scrollbar-track {
+  background: #f5f5f5;
+}
+
+.filter-options::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 3px;
+}
+
+.filter-options::-webkit-scrollbar-thumb:hover {
+  background: #999;
+}
+
+@media (max-width: 768px) {
+  .filter-options {
+    max-height: 200px;
+  }
+}

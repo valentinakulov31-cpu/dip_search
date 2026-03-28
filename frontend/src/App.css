@@ -1,0 +1,59 @@
+.App {
+  min-height: 100vh;
+  background: #fafafa;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.content {
+  display: flex;
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+
+.sidebar {
+  flex: 0 0 280px;
+  background: white;
+  padding: 1.5rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  height: fit-content;
+  position: sticky;
+  top: 2rem;
+}
+
+.main-content {
+  flex: 1;
+}
+
+.results-info {
+  background: white;
+  padding: 1rem 1.5rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.loading {
+  text-align: center;
+  padding: 4rem;
+  font-size: 1.2rem;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .content {
+    flex-direction: column;
+  }
+  
+  .sidebar {
+    flex: 1;
+    position: static;
+  }
+}
